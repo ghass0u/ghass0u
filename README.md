@@ -1,6 +1,5 @@
 # 💫 About Me:
-Hi, I'm Ghassen<br><br>I'm a Product Manager with 5 years in SaaS, e-commerce and media. I like to build: I design, prototype and ship products myself, with AI.<br><br>- I use AI in my daily work to go from an idea to a working product.<br>- I make decisions with data (SQL, analytics).<br>- I design my own UX, from discovery to the shipped product.<br><br>Contact: ghassen.mechergui@etik.com · [LinkedIn](https://linkedin.com/in/ghassen-mechergui)
-
+Hi, I'm Ghassen<br><br>I'm a Product Manager with 5 years in SaaS, e-commerce and media. 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ghassen-mechergui) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ghassen.mechergui@etik.com) 
